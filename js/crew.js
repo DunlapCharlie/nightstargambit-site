@@ -201,7 +201,7 @@
  },
  "kenji_arashi": {
   "name": "Kenji Arashi",
-  "voice": "",
+  "voice": "Dexter Howard",
   "stations": [
    "Gunnery",
    "Damage Control",
@@ -209,11 +209,24 @@
   ],
   "season": 8,
   "teaser": "Believes any problem can be solved by shouting a finishing move loudly enough. His mecha agrees. So, increasingly, does physics.",
-  "lines": []
+  "lines": [
+   {
+    "src": "assets/voice/kenji_arashi_1.mp3",
+    "text": "CAPTAIN! I AM KENJI ARASHI, PILOT OF THE STORMBRINGER! A PILOT SAYS HIS NAME LOUD ENOUGH FOR THE UNIVERSE TO HEAR IT! I'LL FINISH ALL OF YOUR ENEMIES!"
+   },
+   {
+    "src": "assets/voice/kenji_arashi_2.mp3",
+    "text": "THIS IS MY INSIDE VOICE!"
+   },
+   {
+    "src": "assets/voice/kenji_arashi_3.mp3",
+    "text": "Only a chosen few have ever heard this name. BURNING! ARASHI! DRILL! CRUSHER!"
+   }
+  ]
  },
  "aiko": {
   "name": "Aiko",
-  "voice": "",
+  "voice": "Rebecca Mondry-Zanaglio",
   "stations": [
    "Helm",
    "Drones",
@@ -221,7 +234,20 @@
   ],
   "season": 8,
   "teaser": "A space pirate from next Thursday who steals from other days of the week, calls the captain darling, and flew her flag up the hull without asking. Every bounty hunter in the sector has noticed.",
-  "lines": []
+  "lines": [
+   {
+    "src": "assets/voice/aiko_1.mp3",
+    "text": "A measly FIVE HUNDRED?! I stole a moon once, darling!"
+   },
+   {
+    "src": "assets/voice/aiko_2.mp3",
+    "text": "That one's mine, darling. I'm counting it."
+   },
+   {
+    "src": "assets/voice/aiko_3.mp3",
+    "text": "Whoops. That wasn't me, darling. Mostly."
+   }
+  ]
  },
  "xo_nagisa": {
   "name": "XO Nagisa",
